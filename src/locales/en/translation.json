@@ -1,0 +1,348 @@
+{
+  "meta": {
+    "home": {
+      "title": "OMEGA HORIZON | Domestic Staff Recruitment & Management in Cameroon",
+      "description": "Find reliable, verified, and professional staff in Yaoundé. Nannies, housekeepers, cooks, and guards. Your safety is our top priority."
+    },
+    "services": {
+      "title": "Our Services | OMEGA HORIZON - Custom Solutions",
+      "description": "Discover our specialized services: cleaning, childcare, home cooking, senior care, and guarding in Cameroon."
+    },
+    "hire": {
+      "title": "Hire Staff | OMEGA HORIZON",
+      "description": "Need a nanny or a housekeeper? Fill out our form and find the ideal profile in less than 48 hours in Yaoundé."
+    },
+    "worker": {
+      "title": "Work with us | OMEGA HORIZON",
+      "description": "Join the elite of domestic workers in Cameroon. Work with dignity, guaranteed salary, and legal protection."
+    },
+    "security": {
+      "title": "Security & Protection | OMEGA HORIZON",
+      "description": "How we guarantee safety within your home: identity verification, employment contracts, and mediation."
+    },
+    "contact": {
+      "title": "Contact Us | OMEGA HORIZON",
+      "description": "Any questions? Need advice? Our team in Yaoundé is available to assist you."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "hire": "Hire",
+    "worker": "Work",
+    "security": "Security",
+    "contact": "Contact",
+    "cta": "Get Started",
+    "find_worker": "Find a worker"
+  },
+  "home": {
+    "hero_ready": "Ready to transform your daily life?",
+    "hero_quote": "\"A well-managed home is the beginning of happiness.\""
+  },
+  "hero": {
+    "badge": "Verified staff in Yaoundé",
+    "title_part1": "Find reliable staff",
+    "title_part2": "with total security",
+    "description": "OMEGA HORIZON connects demanding households with qualified, verified, and supervised domestic workers in Cameroon.",
+    "find_worker": "Find a worker",
+    "become_worker": "Become a worker",
+    "stats_workers": "Workers",
+    "stats_households": "Satisfied households",
+    "protection": "Protection & Reliability",
+    "verified_profiles": "Verified Profiles",
+    "secure_contract": "Secure Contract"
+  },
+  "features": {
+    "title": "Why choose us?",
+    "subtitle": "OMEGA HORIZON redefines domestic work standards in Cameroon through rigor and trust.",
+    "items": {
+      "verified": {
+        "title": "Verified Staff",
+        "desc": "Each worker undergoes a rigorous interview and verification of background and references."
+      },
+      "security": {
+        "title": "Guaranteed Security",
+        "desc": "We supervise contracts and ensure permanent follow-up for the safety of both parties."
+      },
+      "speed": {
+        "title": "Exceptional Speed",
+        "desc": "Find the ideal profile in less than 48 hours thanks to our qualified database."
+      },
+      "human": {
+        "title": "Human Approach",
+        "desc": "We value the dignity of the worker and respect within the home."
+      },
+      "transparency": {
+        "title": "Total Transparency",
+        "desc": "No hidden fees. Everything is clear from the first introduction."
+      },
+      "quality": {
+        "title": "Service Quality",
+        "desc": "A dedicated team to answer your needs and resolve any dispute quickly."
+      }
+    }
+  },
+  "services": {
+    "title": "Our Specialized Services",
+    "subtitle": "Every home is unique, and so are our services. We select the ideal profile for your comfort.",
+    "see_all": "See all services",
+    "discover": "DISCOVER",
+    "items": {
+      "cleaning": {
+        "title": "Professional Cleaning",
+        "desc": "Daily or periodic cleaning for an interior that is always impeccable."
+      },
+      "babysitting": {
+        "title": "Babysitting",
+        "desc": "Trained and loving nannies for the safety of your little ones."
+      },
+      "cooking": {
+        "title": "Home Cooking",
+        "desc": "Preparation of healthy and balanced meals according to your preferences."
+      },
+      "seniors": {
+        "title": "Senior Care",
+        "desc": "Daily support for the well-being of our elders."
+      },
+      "guarding": {
+        "title": "Guarding",
+        "desc": "Security and surveillance of your property with rigor."
+      },
+      "concierge": {
+        "title": "Concierge",
+        "desc": "Management of your various needs to free up your time."
+      }
+    }
+  },
+  "cta": {
+    "title_part1": "Need qualified staff",
+    "title_part2": "immediately?",
+    "description": "Contact us today for a free consultation. Our team in Yaoundé is ready to assist you.",
+    "whatsapp": "Direct WhatsApp",
+    "call": "Call us"
+  },
+  "footer": {
+    "description": "Your trusted partner for the recruitment and management of domestic staff in Cameroon. Security, Rigor, Professionalism.",
+    "nav_title": "Navigation",
+    "services_title": "Popular Services",
+    "contact_title": "Contact",
+    "address": "Yaoundé, Cameroon - Rue de la joie",
+    "rights": "© {{year}} OMEGA HORIZON COMPANY Ltd. All rights reserved.",
+    "legal": "Legal Mentions",
+    "privacy": "Privacy Policy"
+  },
+  "services_page": {
+    "hero": {
+      "title_part1": "Our Tailor-Made",
+      "title_part2": "Solutions",
+      "subtitle": "Because every home has its own rules, we adapt our services to your specific needs."
+    },
+    "request_service": "Request this service",
+    "custom_pack": {
+      "title": "Can't find what you're looking for?",
+      "subtitle": "We can create a personalized package for your special needs.",
+      "button": "Contact a consultant"
+    },
+    "items": {
+      "cleaning": {
+        "title": "Cleaning & Maintenance",
+        "desc": "A home sparkling with cleanliness without lifting a finger.",
+        "points": ["Floor and surface cleaning", "Professional washing and ironing", "Deep window cleaning", "Kitchen and sanitary disinfection"]
+      },
+      "babysitting": {
+        "title": "Childcare",
+        "desc": "Peace of mind for active parents.",
+        "points": ["Qualified nannies (Live-in/Live-out)", "School runs and accompaniment", "Homework help and activities", "Night and weekend care"]
+      },
+      "cooking": {
+        "title": "Cooking & Nutrition",
+        "desc": "Eat healthy, local or international, at home.",
+        "points": ["Balanced meal preparation", "Mastery of Cameroonian & Western cuisine", "Smart grocery management", "Service for private receptions"]
+      },
+      "support": {
+        "title": "Support Staff",
+        "desc": "Dedicated assistance for every family member.",
+        "points": ["Elderly care", "Experienced housekeepers", "Courteous private drivers", "Vigilant night guards"]
+      }
+    }
+  },
+  "security_page": {
+    "hero": {
+      "badge": "Zero Tolerance for insecurity",
+      "title_part1": "Your Security, Our",
+      "title_part2": "Absolute Priority",
+      "subtitle": "At OMEGA HORIZON, we have implemented the strictest protocols in Cameroon to guarantee serenity within your home."
+    },
+    "points": {
+      "identity": {
+        "title": "Identity Verification",
+        "desc": "Each worker must provide a valid ID card, a certified location map, and a certificate of non-conviction. No exceptions."
+      },
+      "contract": {
+        "title": "Employment Contract",
+        "desc": "We draft contracts that protect both parties: hours, tasks, salary, and mutual respect. Everything is written down."
+      },
+      "mediation": {
+        "title": "Mediation & Disputes",
+        "desc": "In case of a problem, OMEGA HORIZON acts as a neutral mediator to resolve the situation fairly and quickly."
+      },
+      "payment": {
+        "title": "Secure Payment",
+        "desc": "We guarantee that the worker receives their salary and that the employer has an official payment receipt."
+      }
+    },
+    "difference_title": "Why are we different?",
+    "stats": {
+      "audited": { "val": "100%", "label": "Audited Staff" },
+      "support": { "val": "24h/7", "label": "Assistance" },
+      "incidents": { "val": "0", "label": "Serious Incidents" }
+    }
+  },
+  "contact_page": {
+    "hero": {
+      "title": "Let's Talk",
+      "subtitle": "Our team in Yaoundé is available 6 days a week to answer all your questions."
+    },
+    "office": { "title": "Our Office", "content": "Yaoundé, Cameroon - Rue de la joie, Horizon Building" },
+    "phone": { "title": "Phone", "content": "+237 690 00 00 00" },
+    "email": { "title": "Email", "content": "contact@omegahorizon.com" },
+    "fast_support": {
+      "title": "Fast Support",
+      "desc": "For an immediate response, prioritize WhatsApp. Our advisors are online.",
+      "button": "Launch WhatsApp"
+    },
+    "form": {
+      "title": "Send a Message",
+      "name_label": "Your Name",
+      "name_placeholder": "e.g., John Doe",
+      "contact_label": "Email or Phone",
+      "contact_placeholder": "How can we reach you?",
+      "subject_label": "Message Subject",
+      "subject_placeholder": "What do you want to talk about?",
+      "message_label": "Your Message",
+      "message_placeholder": "Write here...",
+      "submit_button": "Send via WhatsApp"
+    },
+    "whatsapp_template": {
+      "header": "New Contact Message",
+      "name": "Name",
+      "contact": "Contact",
+      "subject": "Subject",
+      "message": "Message"
+    }
+  },
+  "hire_page": {
+    "success": {
+      "title": "Request Sent!",
+      "desc": "Thank you for your trust. Your request has been transmitted via WhatsApp. An **OMEGA HORIZON** advisor will contact you shortly.",
+      "button": "Make another request"
+    },
+    "hero": {
+      "title_part1": "Find your",
+      "title_part2": "ideal staff",
+      "subtitle": "Fill out this form and we will perform a rigorous selection for you. Fast, secure, and reliable."
+    },
+    "form": {
+      "name_label": "Your Full Name",
+      "name_placeholder": "e.g., John Doe",
+      "phone_label": "Phone (WhatsApp)",
+      "phone_placeholder": "e.g., 690 00 00 00",
+      "service_label": "Desired Service",
+      "service_options": {
+        "cleaning": "Daily Cleaning",
+        "babysitting": "Childcare (Nanny)",
+        "cooking": "Home Cooking",
+        "seniors": "Senior Care",
+        "guarding": "Guarding",
+        "other": "Other service"
+      },
+      "neighborhood_label": "Neighborhood (Yaoundé)",
+      "neighborhood_placeholder": "e.g., Bastos, Essos...",
+      "frequency_label": "Desired Frequency",
+      "frequency_options": {
+        "live_in": "Full-time (Live-in)",
+        "live_out": "Full-time (Live-out)",
+        "part_time": "Half-time / Part-time",
+        "occasional": "Occasional (Visit)"
+      },
+      "details_label": "Description of needs / Special requirements",
+      "details_placeholder": "e.g., Need a nanny who speaks English...",
+      "submit_button": "Send my request via WhatsApp"
+    },
+    "process": {
+      "title": "Our Process",
+      "step1": { "title": "Analysis", "desc": "Study of your specific needs" },
+      "step2": { "title": "Matching", "desc": "Selection of 3 verified profiles" },
+      "step3": { "title": "Trial", "desc": "Free 48-hour trial period" },
+      "step4": { "title": "Contract", "desc": "Signature and monthly follow-up" }
+    },
+    "help": { "title": "Need help?" },
+    "whatsapp_template": {
+      "header": "New Recruitment Request",
+      "name": "Name",
+      "phone": "Phone",
+      "service": "Service",
+      "neighborhood": "Neighborhood",
+      "frequency": "Frequency",
+      "details": "Details"
+    }
+  },
+  "worker_page": {
+    "success": {
+      "title": "Application Received!",
+      "desc": "Great! Your profile has been sent. We will contact you very soon for a physical interview at our offices in Yaoundé.",
+      "button": "Back"
+    },
+    "hero": {
+      "title": "Work with Dignity",
+      "subtitle": "Join the first agency that truly protects domestic workers in Cameroon. Earn more, work safely.",
+      "button": "Sign up now"
+    },
+    "benefits": {
+      "protection": {
+        "title": "Legal Protection",
+        "desc": "No more abuse. We frame your working conditions with clear and respectful contracts."
+      },
+      "salary": {
+        "title": "Guaranteed Salary",
+        "desc": "You are paid on time, every time, via secure channels (OM/Momo or Cash)."
+      },
+      "evolution": {
+        "title": "Evolution",
+        "desc": "Free training in modern cooking, childcare, and soft skills to increase your value."
+      }
+    },
+    "form": {
+      "title": "Registration Form",
+      "subtitle": "Join the elite of domestic workers in Yaoundé.",
+      "name_label": "First and Last Name",
+      "name_placeholder": "e.g., Marie Ngo",
+      "phone_label": "Phone",
+      "phone_placeholder": "e.g., 6xx xx xx xx",
+      "age_label": "Age",
+      "age_placeholder": "Min 18 years old",
+      "neighborhood_label": "Neighborhood of residence",
+      "neighborhood_placeholder": "e.g., Mimboman",
+      "skills_label": "What work do you do well?",
+      "skills_options": {
+        "cleaning": "Cleaning",
+        "cooking": "Cooking",
+        "babysitting": "Childcare",
+        "seniors": "Senior care"
+      },
+      "experience_label": "Do you have experience? (Details)",
+      "experience_placeholder": "Briefly explain where you have worked before...",
+      "submit_button": "Submit my application via WhatsApp"
+    },
+    "whatsapp_template": {
+      "header": "New Worker Application",
+      "name": "Name",
+      "phone": "Phone",
+      "age": "Age",
+      "neighborhood": "Neighborhood",
+      "skills": "Skills",
+      "experience": "Experience",
+      "age_unit": "years old"
+    }
+  }
+}

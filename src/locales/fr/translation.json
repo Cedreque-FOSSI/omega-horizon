@@ -1,0 +1,348 @@
+{
+  "meta": {
+    "home": {
+      "title": "OMEGA HORIZON | Recrutement & Gestion de Personnel Domestique au Cameroun",
+      "description": "Trouvez un personnel fiable, vérifié et professionnel à Yaoundé. Nounous, ménagères, cuisiniers et gardiens. Votre sécurité est notre priorité absolue."
+    },
+    "services": {
+      "title": "Nos Services | OMEGA HORIZON - Solutions sur-mesure",
+      "description": "Découvrez nos services spécialisés : ménage, garde d'enfants, cuisine à domicile, aide aux seniors et gardiennage au Cameroun."
+    },
+    "hire": {
+      "title": "Recruter du personnel | OMEGA HORIZON",
+      "description": "Besoin d'une nounou ou d'une ménagère ? Remplissez notre formulaire et trouvez le profil idéal en moins de 48h à Yaoundé."
+    },
+    "worker": {
+      "title": "Travailler avec nous | OMEGA HORIZON",
+      "description": "Rejoignez l'élite des travailleurs domestiques au Cameroun. Travaillez avec dignité, salaire garanti et protection juridique."
+    },
+    "security": {
+      "title": "Sécurité & Protection | OMEGA HORIZON",
+      "description": "Comment nous garantissons la sécurité au sein de votre foyer : vérification identitaire, contrats de travail et médiation."
+    },
+    "contact": {
+      "title": "Contactez-nous | OMEGA HORIZON",
+      "description": "Une question ? Besoin d'un conseil ? Notre équipe à Yaoundé est disponible pour vous assister."
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "hire": "Recruter",
+    "worker": "Travailler",
+    "security": "Sécurité",
+    "contact": "Contact",
+    "cta": "C'est parti",
+    "find_worker": "Trouver un travailleur"
+  },
+  "home": {
+    "hero_ready": "Prêt à transformer votre quotidien ?",
+    "hero_quote": "\"Un foyer bien géré est le début du bonheur.\""
+  },
+  "hero": {
+    "badge": "Personnel vérifié à Yaoundé",
+    "title_part1": "Trouvez un personnel fiable",
+    "title_part2": "en toute sécurité",
+    "description": "OMEGA HORIZON connecte les ménages exigeants avec des travailleurs domestiques qualifiés, vérifiés et encadrés au Cameroun.",
+    "find_worker": "Trouver un travailleur",
+    "become_worker": "Devenir travailleur",
+    "stats_workers": "Travailleurs",
+    "stats_households": "Ménages satisfaits",
+    "protection": "Protection & Fiabilité",
+    "verified_profiles": "Profils Vérifiés",
+    "secure_contract": "Contrat Sécurisé"
+  },
+  "features": {
+    "title": "Pourquoi nous choisir ?",
+    "subtitle": "OMEGA HORIZON redéfinit les standards du travail domestique au Cameroun par la rigueur et la confiance.",
+    "items": {
+      "verified": {
+        "title": "Personnel Vérifié",
+        "desc": "Chaque travailleur subit un entretien rigoureux et une vérification de ses antécédents et références."
+      },
+      "security": {
+        "title": "Sécurité Garantie",
+        "desc": "Nous encadrons les contrats et assurons un suivi permanent pour la sécurité des deux parties."
+      },
+      "speed": {
+        "title": "Rapidité Exceptionnelle",
+        "desc": "Trouvez le profil idéal en moins de 48h grâce à notre base de données qualifiée."
+      },
+      "human": {
+        "title": "Approche Humaine",
+        "desc": "Nous valorisons la dignité du travailleur et le respect au sein du foyer."
+      },
+      "transparency": {
+        "title": "Transparence Totale",
+        "desc": "Aucun frais caché. Tout est clair dès la première mise en relation."
+      },
+      "quality": {
+        "title": "Qualité de Service",
+        "desc": "Une équipe dédiée pour répondre à vos besoins et résoudre tout litige rapidement."
+      }
+    }
+  },
+  "services": {
+    "title": "Nos Services Spécialisés",
+    "subtitle": "Chaque foyer est unique, nos services le sont aussi. Nous sélectionnons le profil idéal pour votre confort.",
+    "see_all": "Voir tous les services",
+    "discover": "DÉCOUVRIR",
+    "items": {
+      "cleaning": {
+        "title": "Ménage Professionnel",
+        "desc": "Nettoyage quotidien ou périodique pour un intérieur toujours impeccable."
+      },
+      "babysitting": {
+        "title": "Garde d’enfants",
+        "desc": "Des nounous formées et aimantes pour la sécurité de vos tout-petits."
+      },
+      "cooking": {
+        "title": "Cuisine à Domicile",
+        "desc": "Préparation de repas sains et équilibrés selon vos préférences."
+      },
+      "seniors": {
+        "title": "Aide aux Seniors",
+        "desc": "Accompagnement quotidien pour le bien-être de nos aînés."
+      },
+      "guarding": {
+        "title": "Gardiennage",
+        "desc": "Sécurité et surveillance de votre propriété avec rigueur."
+      },
+      "concierge": {
+        "title": "Conciergerie",
+        "desc": "Gestion de vos besoins divers pour vous libérer du temps."
+      }
+    }
+  },
+  "cta": {
+    "title_part1": "Besoin d'un personnel qualifié",
+    "title_part2": "immédiatement ?",
+    "description": "Contactez-nous aujourd'hui pour une consultation gratuite. Notre équipe à Yaoundé est prête à vous assister.",
+    "whatsapp": "WhatsApp direct",
+    "call": "Nous appeler"
+  },
+  "footer": {
+    "description": "Votre partenaire de confiance pour le recrutement et la gestion du personnel domestique au Cameroun. Sécurité, Rigueur, Professionnalisme.",
+    "nav_title": "Navigation",
+    "services_title": "Services populaires",
+    "contact_title": "Contact",
+    "address": "Yaoundé, Cameroun - Rue de la joie",
+    "rights": "© {{year}} OMEGA HORIZON COMPANY Ltd. Tous droits réservés.",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité"
+  },
+  "services_page": {
+    "hero": {
+      "title_part1": "Nos Solutions",
+      "title_part2": "Sur-Mesure",
+      "subtitle": "Parce que chaque maison a ses propres règles, nous adaptons nos services à vos besoins spécifiques."
+    },
+    "request_service": "Demander ce service",
+    "custom_pack": {
+      "title": "Vous ne trouvez pas ce que vous cherchez ?",
+      "subtitle": "Nous pouvons créer un pack personnalisé pour vos besoins particuliers.",
+      "button": "Contactez un conseiller"
+    },
+    "items": {
+      "cleaning": {
+        "title": "Ménage & Entretien",
+        "desc": "Un foyer brillant de propreté sans lever le petit doigt.",
+        "points": ["Nettoyage sols et surfaces", "Lavage et repassage professionnel", "Nettoyage approfondi des vitres", "Désinfection cuisine et sanitaires"]
+      },
+      "babysitting": {
+        "title": "Garde d'Enfants",
+        "desc": "La tranquillité d'esprit pour les parents actifs.",
+        "points": ["Nounous qualifiées (Logées/Non logées)", "Sorties d'école et accompagnement", "Aide aux devoirs et activités", "Garde de nuit et weekend"]
+      },
+      "cooking": {
+        "title": "Cuisine & Nutrition",
+        "desc": "Mangez sainement, local ou international, chez vous.",
+        "points": ["Préparation de repas équilibrés", "Maîtrise cuisine camerounaise & Occidentale", "Gestion intelligente des courses", "Service pour réceptions privées"]
+      },
+      "support": {
+        "title": "Personnel de Soutien",
+        "desc": "Une assistance dédiée pour chaque membre de la famille.",
+        "points": ["Aide aux personnes âgées", "Gouvernantes de maison expérimentées", "Chauffeurs privés courtois", "Gardiens de nuit vigilants"]
+      }
+    }
+  },
+  "security_page": {
+    "hero": {
+      "badge": "Tolérance Zéro pour l'insécurité",
+      "title_part1": "Votre Sécurité, Notre",
+      "title_part2": "Priorité Absolue",
+      "subtitle": "Chez OMEGA HORIZON, nous avons mis en place les protocoles les plus stricts du Cameroun pour garantir la sérénité au sein de votre foyer."
+    },
+    "points": {
+      "identity": {
+        "title": "Vérification Identitaire",
+        "desc": "Chaque travailleur doit fournir une CNI valide, un plan de localisation certifié et un certificat de non-condamnation. Pas d'exception."
+      },
+      "contract": {
+        "title": "Contrat de Travail",
+        "desc": "Nous rédigeons des contrats qui protègent les deux parties : horaires, tâches, salaire et respect mutuel. Tout est écrit."
+      },
+      "mediation": {
+        "title": "Médiation & Litiges",
+        "desc": "En cas de problème, OMEGA HORIZON intervient comme médiateur neutre pour résoudre la situation équitablement et rapidement."
+      },
+      "payment": {
+        "title": "Paiement Sécurisé",
+        "desc": "Nous garantissons que le travailleur reçoit son salaire et que l'employeur dispose d'un reçu officiel de paiement."
+      }
+    },
+    "difference_title": "Pourquoi nous sommes différents ?",
+    "stats": {
+      "audited": { "val": "100%", "label": "Personnel Audité" },
+      "support": { "val": "24h/7", "label": "Assistance" },
+      "incidents": { "val": "0", "label": "Incidents Graves" }
+    }
+  },
+  "contact_page": {
+    "hero": {
+      "title": "On discute ?",
+      "subtitle": "Notre équipe à Yaoundé est disponible 6j/7 pour répondre à toutes vos questions."
+    },
+    "office": { "title": "Notre Bureau", "content": "Yaoundé, Cameroun - Rue de la joie, Immeuble Horizon" },
+    "phone": { "title": "Téléphone", "content": "+237 690 00 00 00" },
+    "email": { "title": "Email", "content": "contact@omegahorizon.com" },
+    "fast_support": {
+      "title": "Support Rapide",
+      "desc": "Pour une réponse immédiate, privilégiez WhatsApp. Nos conseillers sont en ligne.",
+      "button": "Lancer WhatsApp"
+    },
+    "form": {
+      "title": "Envoyez un message",
+      "name_label": "Votre Nom",
+      "name_placeholder": "Ex: Jean Dupont",
+      "contact_label": "Email ou Téléphone",
+      "contact_placeholder": "Comment vous joindre ?",
+      "subject_label": "Sujet du message",
+      "subject_placeholder": "De quoi voulez-vous parler ?",
+      "message_label": "Votre Message",
+      "message_placeholder": "Écrivez ici...",
+      "submit_button": "Envoyer via WhatsApp"
+    },
+    "whatsapp_template": {
+      "header": "Nouveau Message Contact",
+      "name": "Nom",
+      "contact": "Contact",
+      "subject": "Sujet",
+      "message": "Message"
+    }
+  },
+  "hire_page": {
+    "success": {
+      "title": "Demande Envoyée !",
+      "desc": "Merci pour votre confiance. Votre demande a été transmise via WhatsApp. Un conseiller **OMEGA HORIZON** vous contactera sous peu.",
+      "button": "Faire une autre demande"
+    },
+    "hero": {
+      "title_part1": "Trouvez votre personnel",
+      "title_part2": "idéal",
+      "subtitle": "Remplissez ce formulaire et nous ferons la sélection rigoureuse pour vous. Rapide, sécurisé et fiable."
+    },
+    "form": {
+      "name_label": "Votre Nom Complet",
+      "name_placeholder": "Ex: Jean Dupont",
+      "phone_label": "Téléphone (WhatsApp)",
+      "phone_placeholder": "Ex: 690 00 00 00",
+      "service_label": "Service Recherché",
+      "service_options": {
+        "cleaning": "Ménage quotidien",
+        "babysitting": "Garde d'enfants (Nounou)",
+        "cooking": "Cuisine à domicile",
+        "seniors": "Aide aux seniors",
+        "guarding": "Gardiennage",
+        "other": "Autre service"
+      },
+      "neighborhood_label": "Quartier (Yaoundé)",
+      "neighborhood_placeholder": "Ex: Bastos, Essos...",
+      "frequency_label": "Fréquence souhaitée",
+      "frequency_options": {
+        "live_in": "Temps plein (Logé)",
+        "live_out": "Temps plein (Non logé)",
+        "part_time": "Mi-temps / Temps partiel",
+        "occasional": "Occasionnel (Passage)"
+      },
+      "details_label": "Description des besoins / Particularités",
+      "details_placeholder": "Ex: Besoins d'une nounou qui parle anglais...",
+      "submit_button": "Envoyer ma demande via WhatsApp"
+    },
+    "process": {
+      "title": "Notre Processus",
+      "step1": { "title": "Analyse", "desc": "Étude de vos besoins spécifiques" },
+      "step2": { "title": "Matching", "desc": "Sélection de 3 profils vérifiés" },
+      "step3": { "title": "Essai", "desc": "Période d'essai de 48h gratuite" },
+      "step4": { "title": "Contrat", "desc": "Signature et suivi mensuel" }
+    },
+    "help": { "title": "Besoin d'aide ?" },
+    "whatsapp_template": {
+      "header": "Nouvelle Demande de Recrutement",
+      "name": "Nom",
+      "phone": "Téléphone",
+      "service": "Service",
+      "neighborhood": "Quartier",
+      "frequency": "Fréquence",
+      "details": "Détails"
+    }
+  },
+  "worker_page": {
+    "success": {
+      "title": "Candidature Reçue !",
+      "desc": "Bravo ! Votre profil a été envoyé. Nous vous contacterons très bientôt pour un entretien physique dans nos bureaux à Yaoundé.",
+      "button": "Retour"
+    },
+    "hero": {
+      "title": "Travailler avec Dignité",
+      "subtitle": "Rejoignez la première agence qui protège réellement les travailleurs domestiques au Cameroun. Gagnez mieux, travaillez en sécurité.",
+      "button": "S'inscrire maintenant"
+    },
+    "benefits": {
+      "protection": {
+        "title": "Protection Juridique",
+        "desc": "Finis les abus. Nous encadrons vos conditions de travail par des contrats clairs et respectueux."
+      },
+      "salary": {
+        "title": "Salaire Garanti",
+        "desc": "Vous êtes payés à temps, à chaque fois, via des canaux sécurisés (OM/Momo ou Cash)."
+      },
+      "evolution": {
+        "title": "Évolution",
+        "desc": "Formations gratuites en cuisine moderne, puériculture et savoir-être pour augmenter votre valeur."
+      }
+    },
+    "form": {
+      "title": "Formulaire d'Inscription",
+      "subtitle": "Rejoignez l'élite des travailleurs domestiques de Yaoundé.",
+      "name_label": "Nom et Prénom",
+      "name_placeholder": "Ex: Marie Ngo",
+      "phone_label": "Téléphone",
+      "phone_placeholder": "Ex: 6xx xx xx xx",
+      "age_label": "Âge",
+      "age_placeholder": "Min 18 ans",
+      "neighborhood_label": "Quartier de résidence",
+      "neighborhood_placeholder": "Ex: Mimboman",
+      "skills_label": "Quel travail savez-vous bien faire ?",
+      "skills_options": {
+        "cleaning": "Ménage",
+        "cooking": "Cuisine",
+        "babysitting": "Garde d'enfants",
+        "seniors": "Soin seniors"
+      },
+      "experience_label": "Avez-vous de l'expérience ? (Détails)",
+      "experience_placeholder": "Expliquez brièvement où vous avez déjà travaillé...",
+      "submit_button": "Soumettre ma candidature via WhatsApp"
+    },
+    "whatsapp_template": {
+      "header": "Nouvelle Candidature Travailleur",
+      "name": "Nom",
+      "phone": "Téléphone",
+      "age": "Âge",
+      "neighborhood": "Quartier",
+      "skills": "Compétences",
+      "experience": "Expérience",
+      "age_unit": "ans"
+    }
+  }
+}

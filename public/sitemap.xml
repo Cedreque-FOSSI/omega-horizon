@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://omegahorizon.com/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omegahorizon.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omegahorizon.com/"/>
+    <lastmod>2026-05-02</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://omegahorizon.com/services</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omegahorizon.com/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omegahorizon.com/services"/>
+    <lastmod>2026-05-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://omegahorizon.com/security</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omegahorizon.com/security"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omegahorizon.com/security"/>
+    <lastmod>2026-05-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://omegahorizon.com/hire</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omegahorizon.com/hire"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omegahorizon.com/hire"/>
+    <lastmod>2026-05-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://omegahorizon.com/worker</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omegahorizon.com/worker"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omegahorizon.com/worker"/>
+    <lastmod>2026-05-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://omegahorizon.com/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://omegahorizon.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://omegahorizon.com/contact"/>
+    <lastmod>2026-05-02</lastmod>
+    <priority>0.6</priority>
+  </url>
+</urlset>
